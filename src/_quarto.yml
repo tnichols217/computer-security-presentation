@@ -1,0 +1,21 @@
+project:
+  output-dir: _output
+toc: true
+number-sections: true
+mermaid:
+  theme: dark
+  htmlLabels: false
+format:
+  revealjs:
+    number-sections: false
+    slide-number: c/t
+    show-slide-number: all
+    embed-resources: true
+    progress: true
+    transition: fade
+    background-transition: slide
+    hash: true
+    css: styles.css
+brand:
+  light: _brand.yml
+  dark: _brand.yml
