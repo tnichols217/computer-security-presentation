@@ -3,3 +3,53 @@ title: Open Source Contribution
 subtitle: CSDS 444 - Fall 2025
 author: Trevor Nichols
 ---
+
+## Singularity
+
+Singularity is a container runtime (with optional OCI compatibility) that CWRU uses for their HPC platform.
+
+- I noticed an issue on their issue tracker stating that containers do not get gracefully shut down when passed the SIGTERM signal, which may be an issue especially when running these containers from system services.
+- This issue allowed possible other users to access private information from the container even after the container has stopped, including encrypted containers.
+
+## Learning Go
+
+Before this project I had not written a single line of Go before, so majority of this project was learning Go and their best practices.
+
+- Concepts of concurrency
+- Signal handling in Go specifically
+- Message passing with Go channels
+
+## Reading Code
+
+The next major chunk of time I had to spend was on reading the code of the repository.
+
+- A LOT of code to go through before I even know where I should be contributing
+- Being new to Go, I also had to learn where entrypoints were and how imports work
+    - So that signals can be caught at the highest level possible to maximise impact
+
+## Contributing
+
+Lastly, I actually wrote the code that was necessary to fix the issue
+
+- Once I knew which file was responsible for the issue, I looked deeper into the surrounding code
+    - Checking if there were any repo-specific best-practices to use
+- After, ran tests and builds to check if the code actually fixed the issue at hand
+
+## What I Learned
+
+- Go (the language)
+- I've contributed to OSS before, but not one this big, so trying to make sure I followed everything on the CONTRIBUTORS.md file
+
+## Links
+
+PR: ![https://github.com/sylabs/singularity/pull/3890](https://github.com/sylabs/singularity/pull/3890)
+
+Repo: ![https://github.com/tnichols217/singularity](https://github.com/tnichols217/singularity)
+
+Video: ![https://youtu.be/NOApCPH4ZfQ](https://youtu.be/NOApCPH4ZfQ)
+
+## This Presentation
+
+Repo: ![https://github.com/tnichols217/computer-security-presentation](https://github.com/tnichols217/computer-security-presentation)
+
+Presentation: ![https://tnichols217.github.io/computer-security-presentation/computer-security.html](https://tnichols217.github.io/computer-security-presentation/computer-security.html)
